@@ -2,97 +2,80 @@
 
 Hey! I'm **Akhtar Raza**, a Full-Stack Developer and BCA student from Uttar Pradesh, India.
 
-This repository contains the source code for my personal portfolio. It showcases my projects, technical skills, engineering experience, and selected achievements.
+This repository contains the source code for my personal portfolio. It presents selected projects, technical skills, engineering work, and contact information.
 
-**Portfolio:** [akhtarraza.in](https://www.akhtarraza.in/)
+**Live portfolio:** https://www.akhtarraza.in/
 
----
+## What the portfolio includes
 
-## What's Inside
+- **Interactive introduction** — animated role descriptions, profile links, and resume access.
+- **Project showcase** — selected projects with descriptions, technologies, source repositories, and available live demos.
+- **GitHub activity** — contribution calendar and activity statistics loaded through a Next.js API route using GitHub's GraphQL API.
+- **Technical skills** — frontend, backend, database, and development tools.
+- **Contact form** — server-side validation and email delivery through Resend.
+- **Responsive interface** — mobile-friendly layouts, Framer Motion animations, and Radix UI components.
 
-- **Interactive introduction** — Hero section with animated role descriptions, profile links, and resume access.
-- **GitHub activity** — Contribution calendar and activity statistics powered by GitHub's GraphQL API through a Next.js API route.
-- **Project showcase** — Selected full-stack projects with descriptions, technologies, features, source code, and live demos.
-- **Technical skills** — Organized overview of frontend, backend, database, and development tools.
-- **Contact form** — Server-side validated contact form with email delivery through Resend.
-- **Responsive interface** — Mobile-friendly layouts, Framer Motion animations, and accessible Radix UI components.
+## Featured projects
 
-## Featured Projects
+### Form Engine
+A full-stack form builder with a visual editor, publishing workflows, response management, and analytics.
 
-### 1. Form Engine
+- **Stack:** Next.js, TypeScript, tRPC, Express, PostgreSQL, Drizzle ORM, Turborepo.
+- **Highlights:** type-safe API, resource-level authorization, HTTP-only cookie sessions, server-side submission validation, and protected CSV exports.
+- **Repository:** https://github.com/AkhtarRazaMirza/Form-Engine
 
-A full-stack SaaS form builder and survey workspace with a visual drag-and-drop editor, secure authentication, and response management.
+### Stelix
+An AI-assisted productivity workspace connecting Gmail, Google Calendar, and productivity workflows.
 
-- **Technologies:** Next.js, TypeScript, tRPC, Express, PostgreSQL, Drizzle ORM, Turborepo.
-- **Highlights:** Form builder, field reordering, HTTP-only cookie authentication, CSV exports.
-- [GitHub Repository](https://github.com/AkhtarRazaMirza/Form-Engine)
+- **Stack:** Next.js, TypeScript, Express, PostgreSQL, Drizzle ORM, Groq.
+- **Highlights:** email workflows, calendar management, OAuth integrations, and AI-assisted summaries.
+- **Live demo:** https://stelix.akhtarraza.in/
+- **Repository:** https://github.com/AkhtarRazaMirza/stelix
 
-### 2. Stelix
+### AI PPT Generator
+An AI-powered application for generating and editing presentation decks from prompts.
 
-An AI-assisted productivity workspace that brings Gmail and Google Calendar workflows into one interface.
+- **Stack:** React, TanStack Start, TypeScript, PostgreSQL, Inngest, OpenRouter.
+- **Highlights:** prompt-to-deck generation, editable presentations, and background generation workflows.
+- **Live demo:** https://ppt.akhtarraza.in/
+- **Repository:** https://github.com/AkhtarRazaMirza/Ai-Ppt-genrator
 
-- **Technologies:** Next.js, TypeScript, Express, PostgreSQL, Drizzle ORM, Groq.
-- **Highlights:** Email workflows, calendar management, AI productivity assistant, unified dashboard.
-- [Live Demo](https://stelix.akhtarraza.in/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/stelix)
+### Chaibook — AI Research & Learning
+An AI-assisted research workspace for working with documents, websites, and videos using retrieval-augmented generation.
 
-### 3. AI PPT Generator
+- **Stack:** Next.js, React, Express, PostgreSQL, Prisma, OpenRouter, Pinecone.
+- **Highlights:** multi-source ingestion, semantic retrieval, source-cited answers, summaries, flashcards, and quizzes.
+- **Live demo:** https://lm.akhtarraza.in/
+- **Repository:** https://github.com/AkhtarRazaMirza/NoteBook-ML
 
-An AI-powered platform for creating and exporting presentation decks from prompts.
+### PollBoard
+A real-time polling and analytics platform. The project received first place and a ₹5,000 prize at the CodeEra Hackathon.
 
-- **Technologies:** React, TanStack Start, TypeScript, PostgreSQL, Inngest, OpenRouter.
-- **Highlights:** Prompt-to-deck generation, customizable presentations, background generation workflows.
-- [Live Demo](https://ppt.akhtarraza.in/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/Ai-Ppt-genrator)
+- **Stack:** React, Node.js, Express, MongoDB, Socket.IO, Tailwind CSS.
+- **Highlights:** live poll updates, anonymous and authenticated voting, analytics, and CSV export.
+- **Live demo:** https://pollboard-opal.vercel.app/
+- **Repository:** https://github.com/AkhtarRazaMirza/PollBoard
 
-### 4. Chaibook — AI Learning & Research
-
-An AI-assisted research workspace for exploring documents, websites, and videos using retrieval-augmented generation.
-
-- **Technologies:** Next.js, React, Express, PostgreSQL, Prisma, OpenRouter, Pinecone.
-- **Highlights:** Multi-source ingestion, semantic retrieval, cited answers, summaries, flashcards, and quizzes.
-- [Live Demo](https://lm.akhtarraza.in/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/NoteBook-ML)
-
-### 5. PollBoard
-
-A real-time polling and analytics platform. Awarded **1st place and a ₹5,000 prize at the CodeEra Hackathon**.
-
-- **Technologies:** React, Node.js, Express, MongoDB, Socket.IO, Tailwind CSS.
-- **Highlights:** Live poll updates, anonymous and authenticated voting, analytics, CSV export.
-- [Live Demo](https://pollboard-opal.vercel.app/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/PollBoard)
-
-### 6. Travel Agency Platform
-
+### Travel Agency Platform
 A commercial travel platform built for a travel agency, with package management and booking inquiry workflows.
 
-- **Technologies:** Next.js, TypeScript, Tailwind CSS, PostgreSQL, Drizzle ORM, Redis.
-- **Highlights:** Travel package catalog, administrative CMS, blog management, WhatsApp inquiry workflow.
-- [Live Website](https://aimstravels.in/)
+- **Stack:** Next.js, TypeScript, Tailwind CSS, PostgreSQL, Drizzle ORM, Redis.
+- **Highlights:** travel package catalog, administrative content management, blog management, and WhatsApp inquiry workflow.
+- **Live website:** https://aimstravels.in/
 
----
+## Technology
 
-## Technology Stack
+| Area | Technologies |
+|---|---|
+| Frontend | React, Next.js, TypeScript, JavaScript |
+| Styling and UI | Tailwind CSS, Radix UI, Framer Motion |
+| Backend | Node.js, Express.js, REST APIs, tRPC |
+| Validation | Zod, React Hook Form |
+| Databases and ORM | PostgreSQL, MongoDB, Redis, Prisma, Drizzle ORM |
+| Integrations | Octokit, Resend, AI APIs |
+| Tools | Git, GitHub, Docker, Vercel, pnpm, Turborepo |
 
-**Frontend**
-- React, Next.js, TypeScript, JavaScript
-- Tailwind CSS 3, Radix UI, Framer Motion
-- React Hook Form, Zod
-
-**Backend**
-- Node.js, Express.js
-- REST APIs, tRPC
-- JWT authentication
-
-**Databases and ORM**
-- PostgreSQL, MongoDB, Redis
-- Prisma, Drizzle ORM
-
-**Tools and Integrations**
-- Git, GitHub, Docker, Vercel
-- Octokit, Resend
-- OpenAI API and AI integrations
-
----
-
-## Project Structure
+## Repository structure
 
 ```text
 .
@@ -112,14 +95,94 @@ A commercial travel platform built for a travel agency, with package management 
 │   ├── contact-form.tsx
 │   └── github-stats.tsx
 ├── constants/
-│   └── index.ts
 ├── public/
 ├── tailwind.config.ts
+├── next.config.ts
 └── package.json
 ```
 
-## Run Locally
+## Run locally
 
 ### Prerequisites
 
-- Node.js and
+- Node.js (compatible with Next.js 15)
+- npm
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AkhtarRazaMirza/Portfolio.git
+cd Portfolio
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure environment variables
+
+Create a `.env.local` file in the project root. The following variables are read by the application:
+
+| Variable | Required | Purpose |
+|---|---|---|
+| `GITHUB_TOKEN` | For GitHub contribution statistics | GitHub token used by the server-side Octokit GraphQL request |
+| `RESEND_API_KEY` | For contact form email delivery | Resend API key |
+| `CONTACT_EMAIL` | No | Recipient address for contact form messages; defaults to the portfolio owner's contact address in the route |
+| `RESEND_FROM_EMAIL` | No | Verified sender identity; the route has a default sender value |
+
+Keep API keys in server-side environment variables. Do not expose them through variables prefixed with `NEXT_PUBLIC_` or commit them to Git.
+
+The GitHub activity endpoint requires a valid GitHub token with permission to read the requested public contribution data. The contact form requires a correctly configured Resend account and sender domain.
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open http://localhost:3000.
+
+### 5. Create a production build
+
+```bash
+npm run build
+npm start
+```
+
+## Available scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start Next.js in development mode with Turbopack |
+| `npm run build` | Create a production build |
+| `npm start` | Start the production server |
+| `npm run lint` | Run the configured Next.js lint script |
+
+## API routes
+
+### Contact form — `POST /api/contact`
+
+The contact route validates the request body on the server, enforces a 50 KB payload limit, checks a honeypot field, validates name/email/message lengths, and sends the message through Resend.
+
+### GitHub activity — `GET /api/github?username=<username>`
+
+The GitHub route uses the server-side `GITHUB_TOKEN` to request contribution calendar data through the GitHub GraphQL API. It returns the total contribution count and daily contribution values.
+
+## Notes
+
+- Third-party features depend on valid credentials and provider configuration.
+- Live demos and external integrations should be checked independently; their links in this README do not guarantee continuous availability.
+- This repository does not currently include an `.env.example` file. Configure the variables listed above in your local `.env.local` file.
+- No open-source license is specified in this repository.
+
+## Connect
+
+- **Portfolio:** https://www.akhtarraza.in/
+- **GitHub:** https://github.com/AkhtarRazaMirza
+- **LinkedIn:** https://www.linkedin.com/in/akhtarraza-dev/
+
+---
+
+Built by **Akhtar Raza**.
