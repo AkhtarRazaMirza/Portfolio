@@ -1,150 +1,194 @@
-# Akhtar Raza — Personal Portfolio
+# Akhtar Raza — Full-Stack Developer Portfolio
 
-Hey there! 👋 I'm **Akhtar Raza**, a Full-Stack Developer and BCA student based in Uttar Pradesh, India. 
+Hey! I'm **Akhtar Raza**, a Full-Stack Developer and BCA student from Uttar Pradesh, India.
 
-This repository contains the source code for my personal portfolio website. I built it to showcase my full-stack projects, technical skillset, and open-source work in a clean, responsive, and performant interface.
+This repository contains the source code for my personal portfolio. It showcases my projects, technical skills, engineering experience, and selected achievements.
 
----
-
-## ⚡ What's Inside
-
-- **Hero & Interactive Intro** — Dynamic typewriter effect highlighting my core roles, smooth Framer Motion reveal animations, and direct links to my resume and socials.
-- **Live GitHub Activity Tracker** — A custom dashboard widget wired to GitHub's GraphQL API via Octokit (`/api/github`). It calculates real-time contribution counts, streaks, and an interactive 30-day heatmap.
-- **Curated Projects** — In-depth breakdown of production apps I've built, complete with tech badges, feature highlights, GitHub source code, and live demo links.
-- **Skills & Tech Stack** — Visual grid covering frontend, backend, databases, ORMs, and developer tooling.
-- **Direct Contact Form** — Fully functional messaging system powered by a Next.js API route (`/api/contact`) and Resend, backed by server-side validation.
-- **Modern UI / UX** — Styled with Tailwind CSS, animated with Framer Motion, and built on top of accessible Radix UI primitives with Sonner toast feedback.
+**Portfolio:** [akhtarraza.in](https://www.akhtarraza.in/)
 
 ---
 
-## 🛠️ Built With
+## What's Inside
 
-### Core Framework & Language
-- **[Next.js 15](https://nextjs.org/)** — App Router, Server Components, and Turbopack
-- **[React 19](https://react.dev/)** — UI library
-- **[TypeScript](https://www.typescriptlang.org/)** — Static typing for reliability
+- **Interactive introduction** — Hero section with animated role descriptions, profile links, and resume access.
+- **GitHub activity** — Contribution calendar and activity statistics powered by GitHub's GraphQL API through a Next.js API route.
+- **Project showcase** — Selected full-stack projects with descriptions, technologies, features, source code, and live demos.
+- **Technical skills** — Organized overview of frontend, backend, database, and development tools.
+- **Contact form** — Server-side validated contact form with email delivery through Resend.
+- **Responsive interface** — Mobile-friendly layouts, Framer Motion animations, and accessible Radix UI components.
 
-### Styling & Motion
-- **[Tailwind CSS](https://tailwindcss.com/)** — Utility-first styling
-- **[Framer Motion](https://www.framer.com/motion/)** — Entrance animations and transitions
-- **[Radix UI](https://www.radix-ui.com/)** — Accessible, unstyled component primitives
-- **[Lucide React](https://lucide.dev/)** — Clean iconography
+## Featured Projects
 
-### Backend & Integrations
-- **[Octokit](https://github.com/octokit/octokit.js)** — GitHub GraphQL queries for live contribution stats
-- **[Resend](https://resend.com/)** — Transactional email delivery for the contact form
-- **[React Hook Form](https://react-hook-form.com/)** + **[Zod](https://zod.dev/)** — Form state handling and schema validation
+### 1. Form Engine
+A full-stack SaaS form builder and survey workspace with a visual drag-and-drop editor, secure authentication, and response management.
+
+- **Technologies:** Next.js, TypeScript, tRPC, Express, PostgreSQL, Drizzle ORM, Turborepo.
+- **Highlights:** Form builder, field reordering, HTTP-only cookie authentication, CSV exports.
+- [GitHub Repository](https://github.com/AkhtarRazaMirza/Form-Engine)
+
+### 2. Stelix
+An AI-assisted productivity workspace that brings Gmail and Google Calendar workflows into one interface.
+
+- **Technologies:** Next.js, TypeScript, Express, PostgreSQL, Drizzle ORM, Groq.
+- **Highlights:** Email workflows, calendar management, AI productivity assistant, unified dashboard.
+- [Live Demo](https://stelix.akhtarraza.in/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/stelix)
+
+### 3. AI PPT Generator
+An AI-powered platform for creating and exporting presentation decks from prompts.
+
+- **Technologies:** React, TanStack Start, TypeScript, PostgreSQL, Inngest, OpenRouter.
+- **Highlights:** Prompt-to-deck generation, customizable presentations, background generation workflows.
+- [Live Demo](https://ppt.akhtarraza.in/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/Ai-Ppt-genrator)
+
+### 4. Chaibook — AI Learning & Research
+An AI-assisted research workspace for exploring documents, websites, and videos using retrieval-augmented generation.
+
+- **Technologies:** Next.js, React, Express, PostgreSQL, Prisma, OpenRouter, Pinecone.
+- **Highlights:** Multi-source ingestion, semantic retrieval, cited answers, summaries, flashcards, and quizzes.
+- [Live Demo](https://lm.akhtarraza.in/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/NoteBook-ML)
+
+### 5. PollBoard
+A real-time polling and analytics platform. Awarded **1st place and a ₹5,000 prize at the CodeEra Hackathon**.
+
+- **Technologies:** React, Node.js, Express, MongoDB, Socket.IO, Tailwind CSS.
+- **Highlights:** Live poll updates, anonymous and authenticated voting, analytics, CSV export.
+- [Live Demo](https://pollboard-opal.vercel.app/) · [GitHub Repository](https://github.com/AkhtarRazaMirza/PollBoard)
+
+### 6. Travel Agency Platform
+A commercial travel platform built for a travel agency, with package management and booking inquiry workflows.
+
+- **Technologies:** Next.js, TypeScript, Tailwind CSS, PostgreSQL, Drizzle ORM, Redis.
+- **Highlights:** Travel package catalog, administrative CMS, blog management, WhatsApp inquiry workflow.
+- [Live Website](https://aimstravels.in/)
 
 ---
 
-## 🚀 Featured Projects Highlighted in the Portfolio
+## Technology Stack
 
-1. **[Travel Agency With Admin Panel](https://aimstravels.in/)**
-   - *Stack:* Next.js, TypeScript, Tailwind CSS, Redis, PostgreSQL
-   - *Features:* Real-time booking tracking, dynamic pricing engine, order management, and dedicated admin dashboard.
-   - *Repo:* [AkhtarRazaMirza/Anems-travel](https://github.com/AkhtarRazaMirza/Anems-travel.git)
+**Frontend**
+- React, Next.js, TypeScript, JavaScript
+- Tailwind CSS 3, Radix UI, Framer Motion
+- React Hook Form, Zod
 
-2. **[AI PPT Generator](https://ppt.akhtarraza.in/)**
-   - *Stack:* React, TanStack Start, OpenAI API, PostgreSQL, Inngest
-   - *Features:* Prompt-to-slide creation, automated content summarization, customizable slide decks, and usage analytics.
-   - *Repo:* [AkhtarRazaMirza/Ai-Ppt-genrator](https://github.com/AkhtarRazaMirza/Ai-Ppt-genrator.git)
+**Backend**
+- Node.js, Express.js
+- REST APIs, tRPC
+- JWT authentication
 
-3. **[AI Learning & Research Platform (Notebook-ML)](https://lm.akhtarraza.in/)**
-   - *Stack:* Next.js, Node.js, Prisma, RAG pipeline, OpenAI API
-   - *Features:* Interactive tutorials, researcher collaboration workspaces, semantic vector search, and AI-driven document insights.
-   - *Repo:* [AkhtarRazaMirza/NoteBook-ML](https://github.com/AkhtarRazaMirza/NoteBook-ML.git)
+**Databases and ORM**
+- PostgreSQL, MongoDB, Redis
+- Prisma, Drizzle ORM
+
+**Tools and Integrations**
+- Git, GitHub, Docker, Vercel
+- Octokit, Resend
+- OpenAI API and AI integrations
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
-```text
+\`\`\`text
 .
 ├── app/
 │   ├── api/
-│   │   ├── contact/route.ts     # Resend email handler with server-side validation
-│   │   └── github/route.ts      # GitHub GraphQL endpoint for user activity stats
-│   ├── globals.css              # Global styles & Tailwind theme variables
-│   ├── layout.tsx               # Root layout, fonts, header, footer & toaster
-│   └── page.tsx                 # Main single-page portfolio view
+│   │   ├── contact/
+│   │   │   └── route.ts
+│   │   └── github/
+│   │       └── route.ts
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
 ├── components/
-│   ├── layout/                  # Header (nav, mobile sheet, resume) & Footer
-│   ├── sections/                # Hero, Skills, Projects, Contact
-│   ├── ui/                      # Radix & shadcn/ui custom primitives
-│   ├── contact-form.tsx         # Contact form component with client validation
-│   └── github-stats.tsx         # Heatmap & streak calculation card
+│   ├── layout/
+│   ├── sections/
+│   ├── ui/
+│   ├── contact-form.tsx
+│   └── github-stats.tsx
 ├── constants/
-│   └── index.ts                 # Projects and technologies data
-├── public/                      # Static assets, project screenshots, and resume PDF
-├── tailwind.config.ts           # Custom Tailwind theme & color tokens
+│   └── index.ts
+├── public/
+├── tailwind.config.ts
 └── package.json
-```
+\`\`\`
 
----
+## Run Locally
 
-## 💻 Getting Started Locally
-
-If you want to run a local copy of this portfolio on your machine:
+### Prerequisites
+- Node.js and npm
+- GitHub personal access token for contribution data
+- Resend API key for contact form email delivery
 
 ### 1. Clone the repository
-```bash
+
+\`\`\`bash
 git clone https://github.com/AkhtarRazaMirza/Portfolio.git
 cd Portfolio
-```
+\`\`\`
 
 ### 2. Install dependencies
-```bash
+
+\`\`\`bash
 npm install
-```
+\`\`\`
 
 ### 3. Configure environment variables
-Create a `.env.local` file in the root directory and provide your keys:
 
-```env
-# GitHub Personal Access Token (classic or fine-grained with read access to user profile)
-GITHUB_TOKEN=your_github_personal_access_token
+Create a `.env.local` file in the project root:
 
-# Resend API key for contact form email delivery
+\`\`\`env
+# GitHub API access
+GITHUB_TOKEN=your_github_token
+
+# Resend email service
 RESEND_API_KEY=your_resend_api_key
 
-# Destination email where contact messages should arrive (optional fallback)
+# Optional contact recipient override
 CONTACT_EMAIL=your_email@example.com
-```
 
-> **Note:** Without `GITHUB_TOKEN`, the GitHub activity widget will show a configuration error. Without `RESEND_API_KEY`, messages submitted through the contact form won't dispatch emails.
+# Optional sender override
+RESEND_FROM_EMAIL=Your Name <verified-sender@yourdomain.com>
+\`\`\`
+
+The sender address must be verified with Resend. Keep all secret keys server-side and never commit `.env.local`.
+
+Without `GITHUB_TOKEN`, the GitHub activity endpoint cannot retrieve contribution data. Without `RESEND_API_KEY`, the contact form cannot send messages.
 
 ### 4. Start the development server
-```bash
+
+\`\`\`bash
 npm run dev
-```
+\`\`\`
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the site.
+Open [http://localhost:3000](http://localhost:3000).
 
----
+## Production Build
 
-## 📦 Production Build
+Build and run the production application:
 
-To test or verify the production bundle:
-
-```bash
+\`\`\`bash
 npm run build
 npm run start
-```
+\`\`\`
+
+## Available Scripts
+
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Start the production server |
+| `npm run lint` | Run the configured Next.js lint command |
+
+## Contact
+
+I'm open to discussing full-stack development opportunities, internships, freelance projects, and technical collaborations.
+
+- **Portfolio:** [akhtarraza.in](https://www.akhtarraza.in/)
+- **GitHub:** [AkhtarRazaMirza](https://github.com/AkhtarRazaMirza)
+- **LinkedIn:** [akhtarraza-dev](https://www.linkedin.com/in/akhtarraza-dev)
 
 ---
 
-## 📬 Get in Touch
+*Built with Next.js, React, TypeScript, and a focus on practical full-stack engineering.*
 
-I'm always open to discussing new engineering roles, freelance opportunities, or tech collaborations.
-
-- **Email:** [akhtarrazamirza111@gmail.com](mailto:akhtarrazamirza111@gmail.com)
-- **LinkedIn:** [linkedin.com/in/akhtarraza-dev](https://www.linkedin.com/in/akhtarraza-dev)
-- **GitHub:** [@AkhtarRazaMirza](https://github.com/AkhtarRazaMirza)
-- **Phone:** +91 9129403422
-- **Location:** Fatehpur, Uttar Pradesh, India
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
